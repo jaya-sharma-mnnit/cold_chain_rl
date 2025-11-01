@@ -1,0 +1,19 @@
+# Ignore Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env/
+venv/
+
+
+# Ignore Colab checkpoints
+*.ipynb_checkpoints/
+
+# Ignore logs and outputs
+logs/
+outputs/
+*.pth
+*.h5
+*.zip
